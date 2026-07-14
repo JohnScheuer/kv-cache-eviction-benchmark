@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-07-14T04:52:20.735533+00:00",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 2070",
+  "model": "gpt2-medium",
+  "prefix_len": 512,
+  "eval_len": 128,
+  "policies": [
+    "full",
+    "sliding_64",
+    "sliding_128",
+    "sink4_window60",
+    "sink8_window56",
+    "random_64",
+    "attention_64"
+  ],
+  "prompts": [
+    "repetitive",
+    "wikipedia_style",
+    "technical_ml",
+    "creative_fiction",
+    "dialogue"
+  ]
+}
